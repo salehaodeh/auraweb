@@ -2289,7 +2289,6 @@
       if(presence){ lines.push(presence); }
       if(checkLine){ lines.push(checkLine); }
       if(wishes.length){ lines.push("المهم عندي: " + wishes.join("، ") + "."); }
-      lines.push("إيمتى فينا نحكي شوي؟");
     } else if(lang === "tr"){
       lines.push("Merhaba AuraWeb!");
       var introTr = "Bir " + t.msg_branch[branche] + " işletiyorum";
@@ -2300,7 +2299,6 @@
       if(presence){ lines.push(presence); }
       if(checkLine){ lines.push(checkLine); }
       if(wishes.length){ lines.push("Benim için önemli olanlar: " + wishes.join(", ") + "."); }
-      lines.push("Ne zaman kısaca konuşabiliriz?");
     } else {
       lines.push("Hallo AuraWeb!");
       var intro = "Ich betreibe " + (branche === "other" ? "einen lokalen Betrieb" : "einen Betrieb (" + t.msg_branch[branche] + ")");
@@ -2311,7 +2309,6 @@
       if(presence){ lines.push(presence); }
       if(checkLine){ lines.push(checkLine); }
       if(wishes.length){ lines.push("Wichtig wäre mir: " + wishes.join(", ") + "."); }
-      lines.push("Wann können wir kurz sprechen?");
     }
     return lines.join("\n");
   }
