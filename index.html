@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="AuraWeb baut Websites für Restaurants, Kfz-Werkstätten und Handwerker in Wuppertal und Velbert – ab 249 €, kostenlose Demo vor dem Kauf. Plus PC-Service (Reparatur, Formatieren, schnelle Prüfung, kostenlose Abholung &amp; Lieferung) und KI-Agenten, die Nachrichten beantworten, Termine organisieren und Bestellungen nachverfolgen." />
+<meta name="description" content="AuraWeb baut Websites für Restaurants, Kfz-Werkstätten und Handwerker in Wuppertal und Velbert – ab 249 €, kostenlose Demo vor dem Kauf. Plus PC-Service (Reparatur, Formatieren, schnelle Prüfung, kostenlose Abholung &amp; Lieferung – Problem einfach fotografieren und per WhatsApp senden, wir erkennen es sofort) und KI-Agenten, die Nachrichten beantworten, Termine organisieren und Bestellungen nachverfolgen." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AuraWeb" />
 <meta property="og:title" content="AuraWeb – Websites, PC-Service &amp; KI-Agenten in Wuppertal &amp; Velbert" />
@@ -14,7 +14,7 @@
 <meta property="og:locale:alternate" content="tr_TR" />
 <meta name="twitter:card" content="summary" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"AuraWeb","description":"Websites für Restaurants, Kfz-Werkstätten und Handwerker in Wuppertal und Velbert, kostenlose Demo vor dem Kauf. Plus PC-Service (Computer-Reparatur, Formatieren, schnelle Prüfung, kostenlose Abholung und Lieferung) und KI-Agenten zur Automatisierung, z. B. Nachrichten beantworten, Termine organisieren und Bestellungen nachverfolgen.","email":"auraweb.wuppertal@gmail.com","telephone":"+49 152 08604189","priceRange":"ab 249 €","areaServed":[{"@type":"City","name":"Wuppertal"},{"@type":"City","name":"Velbert"}],"knowsLanguage":["de","ar","tr"],"makesOffer":[{"@type":"Offer","name":"Website für lokale Betriebe","price":"249","priceCurrency":"EUR","description":"Komplette Website ab 249 € einmalig, kostenlose Demo vorher, optionale Pflege 19 €/Monat."},{"@type":"Offer","name":"PC-Service: Computer-Reparatur, Formatieren und schnelle Prüfung","description":"Reparatur, Formatieren und schnelle Prüfung für PC und Laptop in Wuppertal und Velbert – Abholung und Lieferung mit dem Auto kostenlos."},{"@type":"Offer","name":"KI-Agent zur Automatisierung für Betriebe","description":"Ein maßgeschneiderter KI-Agent übernimmt wiederkehrende Aufgaben, z. B. Nachrichten beantworten, Termine organisieren und Bestellungen nachverfolgen."}]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"AuraWeb","description":"Websites für Restaurants, Kfz-Werkstätten und Handwerker in Wuppertal und Velbert, kostenlose Demo vor dem Kauf. Plus PC-Service (Computer-Reparatur, Formatieren, schnelle Prüfung, kostenlose Abholung und Lieferung) und KI-Agenten zur Automatisierung, z. B. Nachrichten beantworten, Termine organisieren und Bestellungen nachverfolgen.","email":"auraweb.wuppertal@gmail.com","telephone":"+49 152 08604189","priceRange":"ab 249 €","areaServed":[{"@type":"City","name":"Wuppertal"},{"@type":"City","name":"Velbert"}],"knowsLanguage":["de","ar","tr"],"makesOffer":[{"@type":"Offer","name":"Website für lokale Betriebe","price":"249","priceCurrency":"EUR","description":"Komplette Website ab 249 € einmalig, kostenlose Demo vorher, optionale Pflege 19 €/Monat."},{"@type":"Offer","name":"PC-Service: Computer-Reparatur, Formatieren und schnelle Prüfung","description":"Reparatur, Formatieren und schnelle Prüfung für PC und Laptop in Wuppertal und Velbert – Abholung und Lieferung mit dem Auto kostenlos. Problem einfach fotografieren und per WhatsApp senden, wir erkennen es sofort."},{"@type":"Offer","name":"KI-Agent zur Automatisierung für Betriebe","description":"Ein maßgeschneiderter KI-Agent übernimmt wiederkehrende Aufgaben, z. B. Nachrichten beantworten, Termine organisieren und Bestellungen nachverfolgen."}]}
 </script>
 <link rel="icon" href="data:," />
 <title>AuraWeb – Websites, PC-Service &amp; KI-Agenten in Wuppertal &amp; Velbert</title>
@@ -389,6 +389,37 @@
   .cta-note{color:var(--hero-muted);font-weight:600;font-size:15.5px}
   .ai .cta-note{color:var(--muted)}
 
+  /* Foto-Diagnose: Problem fotografieren, per WhatsApp senden, sofort erkannt */
+  .pc-snap{
+    position:relative;margin-top:40px;border-radius:22px;padding:30px;
+    background:linear-gradient(135deg,rgba(45,212,191,.17),rgba(245,168,61,.13));
+    border:1.5px solid rgba(45,212,191,.5);
+    display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;
+  }
+  .pc-snap-ic{
+    width:76px;height:76px;border-radius:22px;background:#f5a83d;color:#2a1802;flex:none;
+    display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.35);
+  }
+  .pc-snap-ic .icon{width:40px;height:40px}
+  .pc-snap h3{font-size:clamp(22px,2.6vw,28px);font-weight:800}
+  .pc-snap h3 .hl{color:#f5a83d}
+  .pc-snap p{color:#c9d9ec;font-size:16.5px;margin-top:8px;max-width:44em}
+  .pc-snap-steps{list-style:none;display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 0;padding:0}
+  .pc-snap-steps li{
+    display:inline-flex;align-items:center;gap:9px;background:rgba(7,17,32,.55);
+    border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 16px 8px 9px;
+    font-weight:800;font-size:14.5px;color:#fff;min-height:42px;
+  }
+  html[dir="rtl"] .pc-snap-steps li{padding:8px 9px 8px 16px}
+  .pc-snap-steps .n{
+    width:26px;height:26px;border-radius:50%;background:#2dd4bf;color:#04211d;flex:none;
+    font-family:"Sora",sans-serif;font-weight:800;font-size:13.5px;display:flex;align-items:center;justify-content:center;
+  }
+  .pc-snap-action{display:grid;gap:10px;justify-items:stretch;max-width:300px}
+  .pc-snap-action .btn{min-height:58px;font-size:16.5px;white-space:nowrap}
+  .pc-snap-hint{color:#c9d9ec;font-size:13.5px;font-weight:600;text-align:center;line-height:1.5}
+  .pc-snap .cta-note{text-align:center;font-size:13.5px}
+
   /* ---------- KI-Agent ---------- */
   .ai-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:start}
   .ai h2{font-size:clamp(28px,3.8vw,40px);font-weight:800}
@@ -445,6 +476,14 @@
     .cta-row{margin-top:30px}
     .cta-row .btn{width:100%;min-height:56px}
     .cta-note{text-align:center;width:100%}
+    .pc-snap{grid-template-columns:1fr;gap:18px;padding:24px 20px;margin-top:30px;text-align:center}
+    .pc-snap-ic{width:68px;height:68px;border-radius:20px;margin:0 auto}
+    .pc-snap-ic .icon{width:36px;height:36px}
+    .pc-snap h3{font-size:23px}
+    .pc-snap-steps{justify-content:center;margin-top:4px}
+    .pc-snap-steps li{font-size:14px}
+    .pc-snap-action{max-width:none}
+    .pc-snap-action .btn{width:100%;min-height:58px;white-space:normal}
   }
 
   /* ---------- Beispiele ---------- */
@@ -711,6 +750,7 @@
     <symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
     <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
     <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4"/><path d="M12 8v13M5 12v9h14v-9M12 8s-4.5.2-4.5-2.3C7.5 3.4 12 3.6 12 8ZM12 8s4.5.2 4.5-2.3C16.5 3.4 12 3.6 12 8Z"/></symbol>
   </defs>
 </svg>
@@ -994,12 +1034,25 @@
         </ol>
       </div>
     </div>
-    <div class="cta-row reveal">
-      <a class="btn btn-wa" id="pcWaBtn" href="https://wa.me/4915208604189" target="_blank" rel="noopener">
-        <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>
-        <span data-i18n="pc_cta"></span>
-      </a>
-      <span class="cta-note" data-i18n="pc_note"></span>
+    <div class="pc-snap reveal">
+      <span class="pc-snap-ic"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></span>
+      <div>
+        <h3 data-i18n-html="pc_snap_t"></h3>
+        <p class="d-only" data-i18n="pc_snap_p"></p>
+        <ol class="pc-snap-steps">
+          <li><span class="n">1</span><span data-i18n="pc_snap_s1"></span></li>
+          <li><span class="n">2</span><span data-i18n="pc_snap_s2"></span></li>
+          <li><span class="n">3</span><span data-i18n="pc_snap_s3"></span></li>
+        </ol>
+      </div>
+      <div class="pc-snap-action">
+        <a class="btn btn-wa" id="pcWaBtn" href="https://wa.me/4915208604189" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>
+          <span data-i18n="pc_snap_cta"></span>
+        </a>
+        <span class="pc-snap-hint" data-i18n="pc_snap_hint"></span>
+        <span class="cta-note" data-i18n="pc_note"></span>
+      </div>
     </div>
   </div>
 </section>
@@ -1480,13 +1533,17 @@
       pc3_p: "Kurzer Check, ehrliche Einschätzung: Was ist kaputt, was lohnt sich – bevor Sie sich entscheiden.",
       pc4_t: "Kostenlose Abholung & Lieferung",
       pc4_p: "Wir kommen mit dem Auto zu Ihnen nach Hause oder in den Betrieb – in Wuppertal und Velbert, ohne Anfahrtskosten.",
-      pc_step1_t: "WhatsApp schreiben", pc_step1_p: "Problem kurz beschreiben – gern mit Foto.",
+      pc_step1_t: "Foto machen & WhatsApp senden", pc_step1_p: "Fehlermeldung oder Bildschirm fotografieren und direkt mitschicken – wir erkennen das Problem sofort.",
       pc_step2_t: "Wir holen ab", pc_step2_p: "Kostenlos bei Ihnen zu Hause oder im Betrieb.",
       pc_step3_t: "Prüfung & Reparatur", pc_step3_p: "Ehrliche Rückmeldung, dann reparieren wir.",
       pc_step4_t: "Rücklieferung", pc_step4_p: "Fertig repariert zurück zu Ihnen – ebenfalls kostenlos.",
-      pc_cta: "PC-Problem per WhatsApp beschreiben",
+      pc_snap_t: "Problem? <span class=\"hl\">Einfach fotografieren.</span>",
+      pc_snap_p: "Fehlermeldung, blauer Bildschirm oder komisches Geräusch – machen Sie ein Foto (oder kurzes Video) und schicken Sie es direkt mit Ihrer WhatsApp-Nachricht. So erkennen wir das Problem sofort und sagen Ihnen gleich, was zu tun ist – ganz ohne lange Erklärung.",
+      pc_snap_s1: "Foto machen", pc_snap_s2: "Per WhatsApp senden", pc_snap_s3: "Problem sofort erkannt",
+      pc_snap_cta: "Foto per WhatsApp senden",
+      pc_snap_hint: "WhatsApp öffnet sich – Foto einfach anhängen und senden.",
       pc_note: "Für Privat & Betrieb · Wuppertal & Velbert · Antwort direkt von AuraWeb",
-      pc_msg: "Hallo AuraWeb! Ich habe ein Problem mit meinem Computer und hätte gern eine schnelle Prüfung / Reparatur mit kostenloser Abholung. Das Problem: ",
+      pc_msg: "Hallo AuraWeb! Ich habe ein Problem mit meinem Computer und hätte gern eine schnelle Prüfung / Reparatur mit kostenloser Abholung. Ich sende Ihnen gleich ein Foto vom Problem / von der Fehlermeldung.",
       ai_eyebrow: "Neu bei AuraWeb · Automatisierung",
       ai_title: "Ein KI-Agent, der für Sie <span class=\"hl\">mitarbeitet.</span>",
       ai_sub: "Wir bauen Ihnen einen eigenen KI-Agenten, der eine wiederkehrende Aufgabe in Ihrem Betrieb übernimmt – rund um die Uhr, auch wenn Sie gerade Kunden bedienen oder Feierabend haben. Sie sagen uns, was Sie Zeit kostet – wir automatisieren es.",
@@ -1731,13 +1788,17 @@
       pc3_p: "فحص قصير وتقييم صريح: شو العطل وشو بيستاهل يتصلّح – قبل ما تقرر.",
       pc4_t: "استلام وتوصيل مجاناً",
       pc4_p: "منجي بالسيارة لعندك عالبيت أو عالمحل – بفوبرتال وفيلبرت، وبدون أي كلفة توصيل.",
-      pc_step1_t: "ابعت واتساب", pc_step1_p: "اوصف المشكلة باختصار – وصورة إذا بدك.",
+      pc_step1_t: "صوّر وابعت واتساب", pc_step1_p: "صوّر رسالة الخطأ أو الشاشة وابعتها دغري – منحدّد المشكلة فوراً.",
       pc_step2_t: "منستلم الجهاز", pc_step2_p: "مجاناً من بيتك أو محلك.",
       pc_step3_t: "فحص وتصليح", pc_step3_p: "منخبرك بصراحة، وبعدها منصلّح.",
       pc_step4_t: "منرجّعلك ياه", pc_step4_p: "مصلّح وجاهز – والتوصيل كمان مجاناً.",
-      pc_cta: "اوصف مشكلة الكمبيوتر عبر واتساب",
+      pc_snap_t: "في مشكلة؟ <span class=\"hl\">صوّرها وبس.</span>",
+      pc_snap_p: "رسالة خطأ، شاشة زرقا أو صوت غريب – صوّر المشكلة (أو فيديو قصير) وابعتها دغري مع رسالتك عالواتساب. هيك منحدّد المشكلة فوراً ومنقلك شو لازم ينعمل – بدون شرح طويل.",
+      pc_snap_s1: "صوّر المشكلة", pc_snap_s2: "ابعتها واتساب", pc_snap_s3: "منحدّد العطل فوراً",
+      pc_snap_cta: "ابعت صورة المشكلة واتساب",
+      pc_snap_hint: "بيفتح الواتساب – بس أرفق الصورة وابعتها.",
       pc_note: "للأفراد والمحلات · فوبرتال وفيلبرت · الرد مباشرة من AuraWeb",
-      pc_msg: "مرحبا AuraWeb! عندي مشكلة بالكمبيوتر وبدي فحص سريع / تصليح مع استلام مجاني. المشكلة: ",
+      pc_msg: "مرحبا AuraWeb! عندي مشكلة بالكمبيوتر وبدي فحص سريع / تصليح مع استلام مجاني. رح ابعتلكم هلأ صورة المشكلة / رسالة الخطأ.",
       ai_eyebrow: "خدمة جديدة عند AuraWeb · أتمتة",
       ai_title: "وكيل ذكاء اصطناعي <span class=\"hl\">بيشتغل معك.</span>",
       ai_sub: "منبني لك وكيل ذكاء اصطناعي خاص فيك، بياخد عنك مهمة بتتكرر بشغلك – على مدار الساعة، حتى وأنت مشغول مع الزبائن أو بعد الدوام. أنت قلنا شو عم ياخد من وقتك – ونحنا منأتمته.",
@@ -1982,13 +2043,17 @@
       pc3_p: "Kısa kontrol, dürüst değerlendirme: arıza ne, ne tamire değer – karar vermeden önce.",
       pc4_t: "Ücretsiz teslim alma & teslimat",
       pc4_p: "Arabayla evinize veya işletmenize geliyoruz – Wuppertal ve Velbert içinde, yol ücreti olmadan.",
-      pc_step1_t: "WhatsApp yazın", pc_step1_p: "Sorunu kısaca anlatın – isterseniz fotoğrafla.",
+      pc_step1_t: "Fotoğraf çekin & WhatsApp gönderin", pc_step1_p: "Hata mesajının veya ekranın fotoğrafını çekip hemen gönderin – sorunu anında tespit ederiz.",
       pc_step2_t: "Biz alıyoruz", pc_step2_p: "Evinizden veya işletmenizden ücretsiz.",
       pc_step3_t: "Kontrol & tamir", pc_step3_p: "Dürüst bilgi verip sonra tamir ediyoruz.",
       pc_step4_t: "Geri teslimat", pc_step4_p: "Tamir edilmiş olarak size geri – yine ücretsiz.",
-      pc_cta: "Bilgisayar sorununu WhatsApp ile anlatın",
+      pc_snap_t: "Sorun mu var? <span class=\"hl\">Fotoğrafını çekin, yeter.</span>",
+      pc_snap_p: "Hata mesajı, mavi ekran veya garip bir ses – fotoğrafını (veya kısa videosunu) çekip WhatsApp mesajınızla birlikte hemen gönderin. Böylece sorunu anında tespit edip ne yapılması gerektiğini söyleriz – uzun uzun anlatmanıza gerek yok.",
+      pc_snap_s1: "Fotoğraf çekin", pc_snap_s2: "WhatsApp ile gönderin", pc_snap_s3: "Sorun anında tespit edilir",
+      pc_snap_cta: "Fotoğrafı WhatsApp ile gönderin",
+      pc_snap_hint: "WhatsApp açılır – fotoğrafı ekleyip göndermeniz yeterli.",
       pc_note: "Özel & işletme için · Wuppertal & Velbert · Yanıt doğrudan AuraWeb tarafından",
-      pc_msg: "Merhaba AuraWeb! Bilgisayarımda bir sorun var, ücretsiz teslim alma ile hızlı kontrol / tamir istiyorum. Sorun: ",
+      pc_msg: "Merhaba AuraWeb! Bilgisayarımda bir sorun var, ücretsiz teslim alma ile hızlı kontrol / tamir istiyorum. Sorunun / hata mesajının fotoğrafını şimdi gönderiyorum.",
       ai_eyebrow: "AuraWeb yeniliği · Otomasyon",
       ai_title: "Sizinle birlikte çalışan bir <span class=\"hl\">yapay zekâ ajanı.</span>",
       ai_sub: "İşletmenizde tekrar eden bir görevi üstlenen, size özel bir yapay zekâ ajanı kuruyoruz – siz müşterilerle ilgilenirken veya mesai bitmişken bile, günün her saati. Zamanınızı neyin aldığını söyleyin – biz otomatikleştirelim.",
